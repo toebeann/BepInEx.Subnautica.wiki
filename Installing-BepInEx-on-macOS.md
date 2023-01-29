@@ -1,0 +1,90 @@
+**This guide was written for macOS Monterey. The instructions below should still work for other versions of macOS, but there may be some slight differences.**
+
+If you run into any unexpected issues while following this guide, please join [the Subnautica Modding discord server](https://discord.gg/UpWuWwq) and write a message in one of the `#help-and-support` channels explaining the issue you encountered.
+
+***
+
+At this time, the best way to install BepInEx for macOS is to install by following these instructions:
+
+1. Download the `unix` version of the BepInEx Subnautica Pack. You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
+   
+1. Find Subnautica in your Steam library, then right-click it and choose `Manage` -> `Browse local files`.
+   
+   ![image](https://user-images.githubusercontent.com/45315526/215345592-155f95f9-690b-4384-8285-b0667154c48e.png)
+   
+1. Move the contents of the BepInEx archive you downloaded in step 1 into this folder.
+   
+   ![image](https://user-images.githubusercontent.com/45315526/215345943-b4b282d6-0471-4aa9-beda-0be647a88ea9.png)
+   
+1. If you don't know which branch you're on or you're **not** on the `legacy` branch, skip to step 5. Otherwise, follow these steps for compatibility with QModManager:
+   
+   1. Open the `BepInEx` folder, and from here open the `config` folder.
+   1. Rename the file `BepInEx.cfg` to `BepInEx.stable.cfg`.
+   1. Rename the file `BepInEx.legacy.cfg` to `BepInEx.cfg`.
+   1. Now navigate back to the game folder which contains `Subnautica.app` and the `BepInEx` folder to continue with this guide.
+   
+   **Note**: You should undo these steps if you later migrate to the `stable` branch.
+   
+1. 1. Hold the `Option` key to reveal the path bar at the bottom of the Finder window:
+      
+      ![image](https://user-images.githubusercontent.com/45315526/215346057-c64b0a42-feff-447b-a965-3bc9b9430a76.png)
+      
+   1. Then right-click on the final folder of the path bar (usually "Subnautica") and click `Open in Terminal` from the menu.
+      
+      ![image](https://user-images.githubusercontent.com/45315526/215346129-aad0cbf4-842b-4bd0-92b2-afd3febb5846.png)
+      
+1. In the Terminal window, paste the following command and then press enter:
+   
+   ```
+   chmod u+x run_bepinex.sh
+   ```
+   
+   ![image](https://user-images.githubusercontent.com/45315526/215346216-0b079550-33ab-4987-be33-7a45ca02e4e2.png)
+   
+   **Note**: It's normal for there to be no console output after entering this command.
+   
+1. Close the Terminal window. Back in the Finder window, again holding the `Option` key, right-click the final folder of the path bar and this time click `Copy "Subnautica" as Pathname`.
+   
+   ![image](https://user-images.githubusercontent.com/45315526/215346372-56bdac30-dbf8-44f6-9d9d-0514ef319269.png)
+   
+   Your clipboard should now contain the full path to the Subnautica directory when you paste it with `Command + V`. For example, on my machine it looks like this:
+   `/Users/tobey/Library/Application Support/Steam/steamapps/common/Subnautica`
+   
+1. Back in your Steam library, right-click Subnautica and this time choose `Properties...` from the menu.
+   
+1. In the `General` tab, set your launch options like this:
+   
+   ```
+   "<PASTE THE PATHNAME HERE>/run_bepinex.sh" %command%
+   ```
+   
+   Make sure to remove the `<>`! It should look like this once pasted properly:
+   
+   ![image](https://user-images.githubusercontent.com/45315526/215346645-9a0670cd-f8e7-4d08-9a29-3fa50e5acd5c.png)
+   
+1. Run the game via Steam.
+   
+1. If you see a prompt warning you that "`libdoorstop_x64.dylib`" cannot be opened, follow these steps:
+   
+   1. Open `System Preferences`.
+   1. Go to `Security & Privacy` and select the `General` tab.
+   1. Towards the bottom you should see a message saying that the program was blocked from opening. Click `Open Anyway` and confirm any prompts that pop up.
+   1. Run the game via Steam, confirming any prompts that pop up.
+   
+At this moment, you are done. BepInEx is installed and running. You won't see any indication in-game that BepInEx is working, so it is suggested to install a simple plugin such as [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112):
+
+1. Download the latest version of [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112).
+   
+1. Drag the contents of the archive into the `BepInEx` folder. It should look like this when done correctly:
+   
+   ![image](https://user-images.githubusercontent.com/45315526/215347502-6167b59a-e28f-4d78-8818-60b49e6d0229.png)
+   
+1. Run the game via Steam. Once you reach the main menu, press F5, and if everything is working you should see the Configuration Manager window pop up:
+   
+   ![image](https://user-images.githubusercontent.com/45315526/215347540-4f26a2a6-1756-4ae6-8809-6fe765d5d0f3.png)
+   
+And now you're ready to go wild installing mods. Have fun!
+
+***
+
+If you ran into any unexpected issues while following this guide, please join [the Subnautica Modding discord server](https://discord.gg/UpWuWwq) and write a message in one of the `#help-and-support` channels explaining the issue you encountered.
