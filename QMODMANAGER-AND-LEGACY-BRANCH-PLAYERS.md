@@ -1,0 +1,31 @@
+**BepInEx is _fully_ compatible with QModManager.** In fact, QModManager _requires_ BepInEx.
+
+Mods made for QModManager (hereafter _QMods_) do _**not**_ automatically work with BepInEx - you still need QModManager installed and working. BepInEx loads QModManager, and then QModManager loads QMods. That's how it has always been since QModManager v4.0 released. The only thing that has changed is that the Subnautica 2.0 Living Large update broke QModManager.
+
+**QModManager is therefore _only_ for use on the `legacy` branch.** QMods therefore are also _**only**_ for use on the `legacy` branch.
+
+**BepInEx can be used on _any_ branch.** However, **BepInEx plugins are _usually_ only intended for use on the `stable` branch**, i.e., _not the `legacy` branch_.
+
+There are some notable exceptions of BepInEx plugins which work on any branch, for example Configuration Manager, BepInEx Tweaks and SnapBuilder among a handful of others. _If the plugin does not say it works on the `legacy` branch, do not assume it does._ Instead, look to see if it has a legacy branch version available to download.
+
+There are a handful of mods which are packaged to work as either a QMod or a BepInEx plugin, i.e. they contain a `mod.json` file which is used by QModManager to load as a QMod, but their instructions say they can be installed to the `BepInEx\plugins` folder. In this case, if you are on the `legacy` branch you should install it to the `QMods` folder. Otherwise, install it to the `BepInEx\plugins` folder. The [Subnautica Support Vortex extension](https://www.nexusmods.com/site/mods/202) v3.2.0 or newer should automatically take care of this for you. If it doesn't, the workaround is either to install the mod manually, or in Vortex if you double click the installed mod it brings up the details pane. In this pane, look for the setting `Mod Type` and change this to `BepInEx Plugin`, then redeploy your mods.
+
+## What is the `legacy` branch?
+
+The `legacy` branch is essentially a different version of the game - i.e. the most recent version of the game _before_ the release of the Living Large update. It enables players who were in the middle of a playthrough when the update released to still make use of QModManager and QMods. Using this branch of the game means you do not have access to any of the features of the Living Large update. It is not intended for new players.
+
+## How do I know which branch I'm on?
+
+If you don't know which branch you're on, you're on the `stable` branch i.e. you're playing with the Living Large update and must only use BepInEx plugins - you _cannot_ use QModManager or QMods.
+
+## How can I change branch?
+
+You can only change your branch if you own a copy of the game on Steam. To change it, find the game in your Steam library, right click the name of the game and then click `Properties` in the context menu. From here, click the `Betas` tab and from here you can change your branch.
+
+![A screenshot depicting how to change your branch on Steam.](https://staticdelivery.nexusmods.com/mods/2148/images/118/118-1672245364-913957687.png)
+
+`None` means no branch AKA the `stable` branch, and includes the Living Large update.
+
+`legacy` means the last version of the game which was released _before_ the Living Large update. Using this branch of the game means you do not have access to any of the features of the Living Large update. It is not intended for new players.
+
+`experimental` means an early access version of the game which is newer than the `stable` branch. It is unstable and likely to contain bugs, and there is no guarantee that any mods will work on this branch.
