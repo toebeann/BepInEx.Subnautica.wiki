@@ -4,7 +4,7 @@ If you run into any unexpected issues while following this guide, please join [t
 
 ***
 
-At this time, the best way to install BepInEx for macOS is to install by following these instructions:
+At this time, the best way to install the BepInEx Subnautica Pack on macOS is by following these instructions:
 
 1. Download the `unix` version of the BepInEx Subnautica Pack. You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
    
