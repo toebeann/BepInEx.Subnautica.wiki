@@ -71,7 +71,7 @@ At this time, the best way to install the BepInEx Subnautica Pack on macOS is by
    1. Towards the bottom you should see a message saying that the program was blocked from opening. Click `Open Anyway` and confirm any prompts that pop up.
    1. Run the game via Steam, confirming any prompts that pop up.
    
-At this point, assuming the game opens as normal, you're done! BepInEx is installed! You won't see any indication in-game that BepInEx is running, so it is suggested to install a simple plugin such as [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112):
+At this point, assuming the game opens as normal, you're done! BepInEx is installed! You won't see any indication in-game that BepInEx is running, so it is suggested to install a simple plugin such as [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112) to check it's all working:
 
 1. Download the latest version of [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112).
    
