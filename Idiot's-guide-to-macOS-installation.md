@@ -45,7 +45,7 @@ At this time, the best way to install the BepInEx Subnautica Pack on macOS is by
       cd "<PASTE THE PATHNAME HERE>"
       ```
       
-      **Note*:: Make sure to remove the `<>`! It should look like this once pasted properly:
+      **Note**: Make sure to remove the `<>`! It should look like this once pasted properly:
       
       ![image](https://user-images.githubusercontent.com/45315526/215370531-ca78ba7c-7d7d-4d08-b1b0-38ee0df796e9.png)
       
