@@ -39,7 +39,7 @@ At this time, the best way to install the BepInEx Subnautica Pack on macOS is by
       
       1. Then, open Terminal from the Launchpad.
       
-      1. In the Terminal window, type the following command and then press enter:
+      1. In the Terminal window, type the following command, replacing `<PASTE THE PATHNAME HERE>` with the pathname you just copied, and then press enter:
       
       ```
       cd "<PASTE THE PATHNAME HERE>"
@@ -70,7 +70,7 @@ At this time, the best way to install the BepInEx Subnautica Pack on macOS is by
    
 1. Back in your Steam library, right-click Subnautica and this time choose `Properties...` from the menu.
    
-1. In the `General` tab, set your launch options like this:
+1. In the `General` tab, set your launch options like this, replacing `<PASTE THE PATHNAME HERE>` with the pathname you just copied:
    
    ```
    "<PASTE THE PATHNAME HERE>/run_bepinex.sh" %command%
