@@ -35,7 +35,7 @@ At this time, the best way to install the BepInEx Subnautica Pack on macOS is by
       
       **Note**: On older macOS versions, you may not see the option to `Open in Terminal`. In this case, follow these steps:
       
-      1. Right-click on the final folder the path bar and click `Copy "Subnautica" as pathname`.
+      1. Right-click on the final folder of the path bar and click `Copy "Subnautica" as pathname`.
       
       1. Then, open Terminal from the Launchpad.
       
