@@ -8,7 +8,7 @@ Yes! See the [Usage with QModManager](Usage-with-QModManager) page for more info
 
 ## Where can I find mods made for BepInEx?
 
-You can find some under the `Requirements` section of [the Description tab on the Nexus Mods mod page](https://www.nexusmods.com/subnautica/mods/1108?tab=description), under the heading `Mods requiring this file`. You can also find more at [this third-party website](https://ramuneneptune.github.io/misc/livinglarge.html). More will be coming soon, please be patient.
+You can find some under the `Requirements` section of [the Description tab on the Nexus Mods mod page](https://www.nexusmods.com/subnautica/mods/1108?tab=description), under the heading `Mods requiring this file`. More will be coming soon, please be patient.
 
 ## What's with the weird console window that opens whenever I start the game with BepInEx installed?
 
