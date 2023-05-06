@@ -1,12 +1,12 @@
 **This guide was written for macOS Monterey. The instructions below should still work for other versions of macOS, but there may be some slight differences.**
 
-If you run into any unexpected issues while following this guide, please join [the Subnautica Modding discord server](https://discord.gg/UpWuWwq) and write a message in one of the `#help-and-support` channels explaining the issue you encountered.
+If you run into any unexpected issues while following this guide, please feel free to send me a DM `toebean#0001` on discord explaining the issue and I'll reply when I remember to check my message requests.
 
 ***
 
-At this time, the best way to install the BepInEx Subnautica Pack on macOS is by following these instructions:
+At this time, the best way to install the BepInEx Pack for Subnautica on macOS is by following these instructions:
 
-1. Download the `unix` version of the BepInEx Subnautica Pack. You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
+1. Download the `unix` version of the BepInEx Pack for Subnautica. You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
    
 1. Find Subnautica in your Steam library, then right-click it and choose `Manage` -> `Browse local files`.
    
@@ -105,4 +105,4 @@ And now you're ready to go wild installing mods. Have fun!
 
 ***
 
-If you ran into any unexpected issues while following this guide, please join [the Subnautica Modding discord server](https://discord.gg/UpWuWwq) and write a message in one of the `#help-and-support` channels explaining the issue you encountered.
+If you ran into any unexpected issues while following this guide, please feel free to send me a DM `toebean#0001` on discord explaining the issue and I'll reply when I remember to check my message requests.
