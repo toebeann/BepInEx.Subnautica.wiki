@@ -24,7 +24,7 @@ If you would like to disable the console window entirely, you can do this easily
 
 Some legacy QModManager mods require the legacy BepInEx configuration to function correctly. Please ensure you rename `[game dir]\BepInEx\config\BepInEx.legacy.cfg` to `[game dir]\BepInEx\config\BepInEx.cfg` when using this pack with QModManager.
 
-## I installed QModManager after this and now some of my BepInEx plugins stopped working!
+## I installed QModManager and now some of my BepInEx plugins stopped working!
 
 QModManager ships with an old version of BepInEx, so installing QModManager on top of it will downgrade your BepInEx version. Some BepInEx plugins require the latest BepInEx version to function, so to fix this issue, just reinstall BepInEx.
 
