@@ -1,3 +1,3 @@
 Welcome to the BepInEx.Subnautica wiki!
 
-Here you can find guides for installing the Subnautica BepInEx Pack tailored to various operating systems, as well as an FAQ.
+Here you can find guides for installing the BepInEx Pack for Subnautica tailored to various operating systems, as well as an FAQ.
