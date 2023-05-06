@@ -26,7 +26,7 @@ Some legacy QModManager mods require the legacy BepInEx configuration to functio
 
 ## I installed QModManager after this and now some of my BepInEx plugins stopped working!
 
-QModManager ships with an old version of BepInEx, so installing QModManager on top of it will downgrade your BepInEx version, and some BepInEx plugins require the latest BepInEx version to function. To fix this, just reinstall BepInEx.
+QModManager ships with an old version of BepInEx, so installing QModManager on top of it will downgrade your BepInEx version. Some BepInEx plugins require the latest BepInEx version to function, so to fix this issue, just reinstall BepInEx.
 
 ## I've installed this with Vortex and it doesn't work!
 
