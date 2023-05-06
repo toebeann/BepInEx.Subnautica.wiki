@@ -22,7 +22,7 @@ If you would like to disable the console window entirely, you can do this easily
 
 ## After I installed this alongside QModManager, the game crashed on launch!
 
-Some legacy QModManager mods require a the BepInEx configuration to function correctly. Please ensure you rename `[game dir]\BepInEx\config\BepInEx.legacy.cfg` to `[game dir]\BepInEx\config\BepInEx.cfg` when using this pack with QModManager.
+Some legacy QModManager mods require the legacy BepInEx configuration to function correctly. Please ensure you rename `[game dir]\BepInEx\config\BepInEx.legacy.cfg` to `[game dir]\BepInEx\config\BepInEx.cfg` when using this pack with QModManager.
 
 ## I installed QModManager after this and now some of my BepInEx plugins stopped working!
 
