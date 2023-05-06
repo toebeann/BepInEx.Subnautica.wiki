@@ -6,7 +6,7 @@ Mods made for QModManager (hereafter _QMods_) do _**not**_ automatically work wi
 
 This means that to continue using QModManager and QMods, you must revert your game to the `legacy` branch. See below for more information on the [`legacy` branch](#what-is-the-legacy-branch) and [how to change branches](#how-can-i-change-branch).
 
-BepInEx can be used on _any_ branch of Subnautica, however BepInEx plugins are _usually_ only intended for use on the latest version of Subnautica, and therefore will not work on the `legacy` branch.
+BepInEx can be used on _any_ branch of Subnautica, however BepInEx plugins are _usually_ only intended for use on the latest version of the game, and therefore will not work on the `legacy` branch.
 
 There are some notable exceptions of BepInEx plugins which work on any branch, for example [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112), [BepInEx Tweaks](https://www.nexusmods.com/subnautica/mods/1104) and [SnapBuilder](https://www.nexusmods.com/subnautica/mods/427) among a handful of others. _If the plugin does not say it works on the `legacy` branch, do not assume it does._ Instead, look to see if it has a legacy version available to download.
 
