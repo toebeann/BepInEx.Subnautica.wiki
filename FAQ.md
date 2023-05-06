@@ -2,9 +2,9 @@
 
 BepInEx is a general purpose framework for Unity modding. This is a BepInEx pack for Subnautica, preconfigured and ready to use.
 
-## Will this load my broken QModManager mods?
+## Is it compatible with QModManager?
 
-No. BepInEx is only capable of loading mods which were made for BepInEx. Mods made for QModManager still rely on QModManager.
+Yes! See the [Usage with QModManager](../Usage-with-QModManager) page for more information.
 
 ## Where can I find mods made for BepInEx?
 
@@ -47,4 +47,4 @@ Mods operate under the assumption that the game is in a specific state, has spec
 
 ## I have a problem that isn't described above!
 
-Your best option for troubleshooting is to join the [Subnautica Modding discord server](https://discord.gg/UpWuWwq) and post details of your issue in one of the `#help-and-support` channels. You may not get instant answers, but you'll usually get help for your issues far more quickly than by any other means. **Please be _respectful_ to those trying to help you** - they are community volunteers.
+Feel free to post a comment on [the Posts tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=posts) describing your issue, and I'll try to help you out.
