@@ -16,14 +16,14 @@ At this time, the best way to install the BepInEx Subnautica Pack on macOS is by
    
    ![image](https://user-images.githubusercontent.com/45315526/215345943-b4b282d6-0471-4aa9-beda-0be647a88ea9.png)
    
-1. If you don't know which branch you're on or you're **not** on the `legacy` branch, skip to step 5. Otherwise, follow these steps for compatibility with QModManager:
+1. If you aren't using QModManager mods, skip to step 5. Otherwise, follow these steps:
    
    1. Open the `BepInEx` folder, and from here open the `config` folder.
    1. Rename the file `BepInEx.cfg` to `BepInEx.stable.cfg`.
    1. Rename the file `BepInEx.legacy.cfg` to `BepInEx.cfg`.
    1. Now navigate back to the game folder which contains `Subnautica.app` and the `BepInEx` folder to continue with this guide.
    
-   **Note**: You should undo these steps if you later migrate to the `stable` branch.
+   **Note**: Please remember to undo these changes if you later stop using QModManager mods.
    
 1. 1. Hold the `Option` key to reveal the path bar at the bottom of the Finder window:
       
