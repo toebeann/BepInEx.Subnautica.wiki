@@ -2,13 +2,13 @@
 
 **BepInEx is _fully_ compatible with QModManager.** In fact, QModManager _requires_ BepInEx.
 
-Mods made for QModManager (hereafter _QMods_) do _**not**_ automatically work with BepInEx - you still need QModManager installed and working. BepInEx loads QModManager, and then QModManager loads QMods. That's how it has always been since QModManager v4.0 released. The only thing that has changed is that the Subnautica 2.0 Living Large update broke QModManager.
+Mods made for QModManager (hereafter _QMods_) do _**not**_ automatically work with BepInEx - you still need QModManager installed and working. BepInEx loads QModManager, and then QModManager loads QMods. That's how it has always been since QModManager v4.0 released. The only thing that has changed is that QModManager is not compatible with the Subnautica 2.0 Living Large update and has been deprecated, meaning it will no longer receive updates and that QMods no longer function since the Living Large update.
 
-**QModManager is therefore _only_ for use on the `legacy` branch.** QMods therefore are also _**only**_ for use on the `legacy` branch.
+This means that to continue using QModManager and QMods, you must revert your game to the `legacy` branch. See below for more details.
 
-**BepInEx can be used on _any_ branch.** However, **BepInEx plugins are _usually_ only intended for use on the `stable` branch**, i.e., _not the `legacy` branch_.
+BepInEx can be used on _any_ branch, however **BepInEx plugins are _usually_ only intended for use on the latest version of Subnautica, and therefore will not work on the `legacy` branch.
 
-There are some notable exceptions of BepInEx plugins which work on any branch, for example Configuration Manager, BepInEx Tweaks and SnapBuilder among a handful of others. _If the plugin does not say it works on the `legacy` branch, do not assume it does._ Instead, look to see if it has a legacy branch version available to download.
+There are some notable exceptions of BepInEx plugins which work on any branch, for example [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112), [BepInEx Tweaks](https://www.nexusmods.com/subnautica/mods/1104) and [SnapBuilder](https://www.nexusmods.com/subnautica/mods/427) among a handful of others. _If the plugin does not say it works on the `legacy` branch, do not assume it does._ Instead, look to see if it has a legacy version available to download.
 
 There are a handful of mods which are packaged to work as either a QMod or a BepInEx plugin, i.e. they contain a `mod.json` file which is used by QModManager to load as a QMod, but their instructions say they can be installed to the `BepInEx\plugins` folder. In this case, if you are on the `legacy` branch you should install it to the `QMods` folder. Otherwise, install it to the `BepInEx\plugins` folder. The [Subnautica Support Vortex extension](https://www.nexusmods.com/site/mods/202) v3.2.0 or newer should automatically take care of this for you. If it doesn't, the workaround is either to install the mod manually, or in Vortex if you double click the installed mod it brings up the details pane. In this pane, look for the setting `Mod Type` and change this to `BepInEx Plugin`, then redeploy your mods.
 
