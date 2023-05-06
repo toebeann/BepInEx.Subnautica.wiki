@@ -4,7 +4,7 @@
 
 Mods made for QModManager (hereafter _QMods_) do _**not**_ automatically work with BepInEx - you still need QModManager installed and working. BepInEx loads QModManager, and then QModManager loads QMods. That's how it has always been since QModManager v4.0 released. The only thing that has changed is that QModManager is incompatible with the Subnautica 2.0 Living Large update and has been deprecated, meaning it will no longer receive updates and that QMods no longer function since the Living Large update.
 
-This means that to continue using QModManager and QMods, you must revert your game to the `legacy` branch. See below for more details on the [`legacy` branch](#what-is-the-legacy-branch) and [how to change branches](#how-can-i-change-branch).
+This means that to continue using QModManager and QMods, you must revert your game to the `legacy` branch. See below for more information on the [`legacy` branch](#what-is-the-legacy-branch) and [how to change branches](#how-can-i-change-branch).
 
 BepInEx can be used on _any_ branch of Subnautica, however BepInEx plugins are _usually_ only intended for use on the latest version of Subnautica, and therefore will not work on the `legacy` branch.
 
