@@ -12,6 +12,12 @@ There are some notable exceptions of BepInEx plugins which work on any branch, f
 
 There are a handful of mods which are packaged to work as either a QMod or a BepInEx plugin, i.e. they contain a `mod.json` file which is used by QModManager to load as a QMod, but their instructions say they can be installed to the `BepInEx\plugins` folder. In this case, if you are on the `legacy` branch you should install it to the `QMods` folder. Otherwise, install it to the `BepInEx\plugins` folder. The [Subnautica Support Vortex extension](https://www.nexusmods.com/site/mods/202) v3.2.0 or newer should automatically take care of this for you. If it doesn't, the workaround is either to install the mod manually, or in Vortex if you double click the installed mod it brings up the details pane. In this pane, look for the setting `Mod Type` and change this to `BepInEx Plugin`, then redeploy your mods.
 
+## Are there any caveats for BepInEx x QModManager compatibility?
+
+- Some legacy QModManager mods require the legacy BepInEx configuration to function correctly. Ensure you are using the `BepInEx.legacy.cfg` when using BepInex with QModManager, and that you are using the non-legacy configuration otherwise. Installing with [Vortex Mod Manager](https://www.nexusmods.com/about/vortex/) should handle this for you.
+
+- QModManager ships with an old version of BepInEx. If you install QModManager after installing this BepInEx pack, you will be downgrading your version of BepInEx in the process, and some BepInEx plugins will stop working as they require a newer version of BepInEx. To remedy this, simply reinstall BepInEx after installing QModManager. Installing with [Vortex Mod Manager](https://www.nexusmods.com/about/vortex/) should handle this for you.
+
 ## What is the `legacy` branch?
 
 The `legacy` branch is essentially a different version of the game - i.e. the most recent version of the game _before_ the release of the Living Large update. It enables players who were in the middle of a playthrough when the update released to still make use of QModManager and QMods. Using this branch of the game means you do not have access to any of the features of the Living Large update. It is not intended for new players.
