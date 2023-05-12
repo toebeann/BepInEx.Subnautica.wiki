@@ -20,7 +20,7 @@ There are a handful of mods which are packaged to work as either a QMod or a Bep
 
 ## What if they release another update to Subnautica which breaks compatibility with BepInEx? Won't we end up in the same situation?
 
-The major difference between BepInEx and QModManager is that BepInEx itself does not interact with or depend on the game assemblies to function, while QModManager does. Because of QModManagers dependency on the game assemblies, it has been brittle and prone to breaking whenever the game updates.
+The major difference between BepInEx and QModManager is that BepInEx itself does not interact with or depend on the game assemblies to function, while QModManager does. Because of QModManager's dependency on the game assemblies, it has been brittle and prone to breaking whenever the game updates.
 
 Meanwhile, BepInEx 5 only relies on the Unity game engine to function and is compatible with every version of Unity since Unity 5 (released in 2015), so it is far less likely to stop working if the game updates. We have not yet witnessed an update to Subnautica which has prevented BepInEx from working since we started using it to power QModManager in 2020.
 
