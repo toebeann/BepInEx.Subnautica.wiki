@@ -20,9 +20,13 @@ There are a handful of mods which are packaged to work as either a QMod or a Bep
 
 ## What if they release another update to Subnautica which breaks compatibility with BepInEx? Won't we end up in the same situation?
 
-The major difference between BepInEx and QModManager is that BepInEx itself does not interact with or depend on the game assemblies to function, while QModManager does. This means that QModManager has been extremely brittle and prone to breaking whenever the game updates. BepInEx v5 only relies on the Unity game engine to function and is compatible with every version of Unity since Unity 5 (released in 2015), so it is extremely unlikely to stop working if the game updates.
+The major difference between BepInEx and QModManager is that BepInEx itself does not interact with or depend on the game assemblies to function, while QModManager does. Because of QModManagers dependency on the game assemblies, it has been brittle and prone to breaking whenever the game updates.
 
-Some BepInEx plugins or patchers might stop working when the game is updated if they rely on game code which has been changed by the update, but those which do not will be unaffected and continue to function. This means that only those mods which are specifically affected by an update will need to be updated, not all mods, and not BepInEx itself. This is part of the reason why the community is moving away from QModManager, why it has been deprecated, and why we believe BepInEx is the right mod loader for the future of Subnautica.
+Meanwhile, BepInEx 5 only relies on the Unity game engine to function and is compatible with every version of Unity since Unity 5 (released in 2015), so it is far less likely to stop working if the game updates. We have not yet witnessed an update to Subnautica which has prevented BepInEx from working since we started using it to power QModManager in 2020.
+
+Some BepInEx plugins might stop working when the game is updated if they rely on game code which has been changed by the update, but those which do not will be unaffected. BepInEx plugins which are affected will need to be updated - just as they would if they were a QMod - but unaffected plugins and BepInEx itself will continue to function without any update required.
+
+These factors are part of the reason why the community is moving away from QModManager, why it has been deprecated, and why we believe BepInEx is the right mod loader for the future of Subnautica.
 
 ## What is the `legacy` branch?
 
