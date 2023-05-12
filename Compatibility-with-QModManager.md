@@ -30,7 +30,9 @@ These factors are part of the reason why the community is moving away from QModM
 
 ## What is the `legacy` branch?
 
-The `legacy` branch is an old version of the game; specifically it is the last version of the game released prior to the Living Large update which was released in December 2022. It enables players who were in the middle of a playthrough when the update released to still make use of QModManager and QMods by reverting to this branch. Using the `legacy` branch means you do not have access to any of the new features which were added in the Living Large update. It is not recommended for new players.
+The `legacy` branch is an old version of the game; specifically it is the last version of the game released prior to the Living Large update which was released in December 2022. It enables players who were in the middle of a playthrough when the update released to still make use of QModManager and QMods by reverting to this branch.
+
+Using the `legacy` branch means you do not have access to any of the new features which were added in the Living Large update. It is not recommended for new players.
 
 ## How do I know which branch I'm on?
 
