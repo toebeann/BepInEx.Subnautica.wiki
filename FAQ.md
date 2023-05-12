@@ -4,11 +4,16 @@ BepInEx is a general purpose framework for Unity modding. This is a BepInEx pack
 
 ## Is it compatible with QModManager?
 
-Yes! Just keep in mind that QModManager only works on the `legacy` branch, and **many BepInEx plugins are _not_ intended for use on the `legacy` branch**. Please see the [Compatibility with QModManager](Compatibility-with-QModManager) page for more information.
+Yes! Just keep in mind the following:
 
-## Can BepInEx load QMods?
+- QModManager _only_ works on the `legacy` branch of Subnautica
+- most BepInEx plugins are _not_ intended for use on the `legacy` branch
 
-Indirectly yes, but **only if you install QModManager** and you are playing on the `legacy` branch. Please note that **many BepInEx plugins are _not_ intended for use on the `legacy` branch**, however. Please see the [Compatibility with QModManager](Compatibility-with-QModManager) page for more information.
+Please see the [Compatibility with QModManager](Compatibility-with-QModManager) page for more information.
+
+## Can BepInEx load QMods _without_ QModManager?
+
+No.
 
 ## Where can I find mods made for BepInEx?
 
