@@ -18,6 +18,8 @@ There are a handful of mods which are packaged to work as either a QMod or a Bep
 
 - QModManager ships with an old version of BepInEx. If you install QModManager after installing this BepInEx pack, you will be downgrading your version of BepInEx in the process, and some BepInEx plugins will stop working as they require a newer version of BepInEx. To remedy this, simply reinstall BepInEx after installing QModManager. Installing with [Vortex Mod Manager](https://www.nexusmods.com/about/vortex/) should handle this for you.
 
+- On macOS, QModManager can be a bit tricky to install correctly. Follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide and you should be good to go.
+
 ## What if they release another update to Subnautica which breaks compatibility with BepInEx? Won't we end up in the same situation?
 
 The major difference between BepInEx and QModManager is that BepInEx itself does not interact with or depend on the game assemblies to function, while QModManager does. Because of QModManager's dependency on the game assemblies, it has been brittle and prone to breaking whenever the game updates.
