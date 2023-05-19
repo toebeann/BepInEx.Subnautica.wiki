@@ -36,16 +36,6 @@ If you run into any unexpected issues while following this guide, please feel fr
    
    ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/85674926-52ad-4f30-bd5e-dff9d9ebcde8)
    
-    You can now close the downloaded QModManager archive.
-
-1. Navigate into the game's `BepInEx/config` folder.
-   
-   ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/d66a7384-4094-48d0-b475-cc42defb7a59)
-
-1. Rename `BepInEx.cfg` to `BepInEx.stable.cfg`
-
-1. Rename `BepInEx.legacy.cfg` to `BepInEx.cfg`
-
 1. At this point, you should be done! Run the game and you should see the Mods tab in the Options menu.
    
    ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/bbcf4705-b775-4d9c-877e-70df21d42f3c)
