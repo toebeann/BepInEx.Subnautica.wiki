@@ -6,7 +6,7 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ## Prerequisites
 
-- Make sure you have BepInEx successfully installed and working. Follow [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation) if you are unsure!
+- Make sure you have BepInEx v5.4.21-payload.1.5.1 or newer successfully installed and working. Follow [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation) if you are unsure!
 
 - You must be on the `legacy` branch of Subnautica for QModManager to work. See the [How can I change branch?](https://github.com/toebeann/BepInEx.Subnautica/wiki/Compatibility-with-QModManager#how-can-i-change-branch) section of the [Compatibility with QModManager](https://github.com/toebeann/BepInEx.Subnautica/wiki/Compatibility-with-QModManager) page for details.
   
