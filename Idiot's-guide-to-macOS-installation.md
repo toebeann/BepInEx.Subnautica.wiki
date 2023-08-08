@@ -8,9 +8,11 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ***
 
-At this time, the best way to install the BepInEx Pack for Subnautica on macOS is by following these instructions:
+## Prerequisites
 
-1. Buy the game on Steam. Unfortunately, the only way to run the game with mods on macOS is to own the game on Steam. The Epic Games Launcher and other vendors are not currently supported for modding Subnautica on macOS.
+- You must own Subnautica on Steam to install mods. The Epic Games Launcher and other vendors are not currently supported on macOS.
+
+## Installation
 
 1. Download Tobey's BepInEx Pack for Subnautica. You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
    
