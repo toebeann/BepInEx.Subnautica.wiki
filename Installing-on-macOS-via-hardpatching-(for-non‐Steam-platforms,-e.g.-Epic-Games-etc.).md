@@ -91,7 +91,7 @@ QModManager is not supported via this installation method, nor are any mods whic
          
          You can now continue to step 2 of this guide.
          
-   If you were _still_ unable to determine how to find your Subnautica installation folder, there is one last thing you can try:
+   If you were still unable to determine how to find your Subnautica installation folder, there is one last thing you can try:
    
    1. Open Terminal from the Launchpad if it's not already open.
    
