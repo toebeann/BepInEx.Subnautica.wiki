@@ -10,7 +10,7 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ## Epic Games and other non-Steam platforms
 
-[Click here for a full guide on installing Tobey's BepInEx Pack for Subnautica on non-Steam platforms](Installing-Tobey's-BepInEx-Pack-for-Subnautica-on-macOS-via-hardpatcher-(for-non‐Steam-platforms,-e.g.-Epic-Games-etc.))
+[Click here for a full guide on installing Tobey's BepInEx Pack for Subnautica on non-Steam platforms](Installing-on-macOS-via-hardpatching-(for-non‐Steam-platforms,-e.g.-Epic-Games-etc.))
 
 ## Steam
 
