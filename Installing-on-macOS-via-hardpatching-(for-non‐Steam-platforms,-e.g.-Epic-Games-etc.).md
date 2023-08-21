@@ -8,8 +8,8 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 QModManager is not supported via this installation method, nor are any mods which require it:
 
-1. QModManager requires the `legacy` Steam beta branch, which is an old version of Subnautica and is _only_ available on Steam.
-1. QModManager requires the use of BepInEx patchers to function, and this installation method only supports BepInEx plugins.
+1. QModManager requires the `legacy` Steam beta branch, which is _only_ available on Steam.
+1. QModManager requires the use of BepInEx patchers, and this installation method only supports BepInEx plugins.
 
 ***
 
