@@ -119,12 +119,14 @@ QModManager is not supported via this installation method, nor are any mods whic
    
    1. Download [Tobey's BepInEx Pack for Subnautica](https://www.nexusmods.com/subnautica/mods/1108). You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
    
-   1. Open your Subnautica installation folder in Finder (where the `Subnautica.app` is, not it's contents!). If you already closed it but still have Terminal open, you can simply paste the following command in Terminal:
+   1. Open your Subnautica installation folder in Finder (where the `Subnautica.app` is). If you already closed it but still have Terminal open from running the hardpatcher, you can simply paste and run the following command in Terminal:
       
       ```sh
       open .
       ```
-   
+      
+      ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/4b52ceeb-e6fd-441e-ae83-f3e3e89d8d8d)
+      
    1. Move the contents of the BepInEx pack archive you previously downloaded into this folder.
       
       ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/0f0ba9e4-7de3-4531-bccc-62ad392ca3f5)
