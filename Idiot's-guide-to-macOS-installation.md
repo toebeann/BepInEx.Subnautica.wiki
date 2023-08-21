@@ -4,23 +4,23 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ***
 
-**IMPORTANT NOTE**: If you wish to also use QModManager, it is _highly_ recommended to follow this guide first to get BepInEx working, and then follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide to get QModManager to work on macOS.
+**IMPORTANT NOTE**: If you wish to also use QModManager, it is _highly_ recommended to follow this guide first to get BepInEx working, and then follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide to get QModManager to work on macOS. Note that QModManager is only available if you own the game on Steam.
 
 ***
 
-## Prerequisites
+## Epic Games and other non-Steam platforms
 
-- You must own Subnautica on Steam to install mods. Other vendors are not currently supported on macOS.
+[Click here for a full guide on installing Tobey's BepInEx Pack for Subnautica on non-Steam platforms](Installing-Tobey's-BepInEx-Pack-for-Subnautica-on-macOS-via-hardpatcher-(for-non‐Steam-platforms,-e.g.-Epic-Games-etc.))
 
-## Installation
+## Steam
 
-1. Download Tobey's BepInEx Pack for Subnautica. You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
+1. Download [Tobey's BepInEx Pack for Subnautica](https://www.nexusmods.com/subnautica/mods/1108). You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
    
 1. Find Subnautica in your Steam library, then right-click it and choose `Manage` -> `Browse local files`.
    
    ![image](https://user-images.githubusercontent.com/45315526/215345592-155f95f9-690b-4384-8285-b0667154c48e.png)
    
-1. Move the contents of the BepInEx archive you downloaded in step 1 into this folder.
+1. Move the contents of the BepInEx archive you downloaded into this folder.
    
    ![image](https://user-images.githubusercontent.com/45315526/215345943-b4b282d6-0471-4aa9-beda-0be647a88ea9.png)
    
@@ -40,7 +40,7 @@ If you run into any unexpected issues while following this guide, please feel fr
       
       1. In the Terminal window, type the following command, replacing `<PASTE THE PATHNAME HERE>` with the pathname you just copied, and then press enter:
       
-      ```
+      ```sh
       cd "<PASTE THE PATHNAME HERE>"
       ```
       
@@ -52,7 +52,7 @@ If you run into any unexpected issues while following this guide, please feel fr
       
 1. In the Terminal window, paste the following command and then press enter:
    
-   ```
+   ```sh
    chmod u+x run_bepinex.sh
    ```
    
