@@ -104,7 +104,7 @@ And now you're ready to go wild installing mods. Have fun!
 
 ***
 
-If you wish to also use QModManager, you will need to follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide to get QModManager to work on macOS.
+If you wish to also use QModManager, you will need to follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide to get QModManager to work on macOS. Note that QModManager is only available if you own the game on Steam.
 
 ***
 
