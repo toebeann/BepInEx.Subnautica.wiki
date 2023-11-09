@@ -37,7 +37,7 @@ If you own the game on Steam, simply [click here to jump straight to the Steam i
       
       <img width="710" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/9d89d86c-9afa-4865-baa4-f4b475cfbad7">
       
-   1. Hold the `Option` key to reveal the path bar at the bottom of the Finder window, and make a note of the location of where the game is installed. We'll need to know this when we add it to Steam.
+   1. Hold the `Option` key to reveal the path bar at the bottom of the Finder window, and make a note of the location where the game is installed. We'll need to know this when we add it to Steam.
 
       <img width="920" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/cd87313e-bc36-4793-ad42-ff112df4f4a8">
       
