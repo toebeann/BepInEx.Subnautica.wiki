@@ -46,7 +46,7 @@ QModManager is not supported via this installation method, nor are any mods whic
          
          You can now continue to step two of this guide.
          
-   If you don't own Subnautica on Epic Games and are unable to determine how to find your Subnautica installation folder, follow [the guide locate it by brute force](Locating-Subnautica's-install-location-on-macOS-(the-brute-force-approach)), then continue from step two of this guide once you have a Terminal window open at its location (open Terminal and enter `cd "<PATH>"` once you've got the right path in your clipboard).
+   If you don't own Subnautica on Epic Games and are unable to determine how to find your Subnautica installation folder, follow [the guide to locate it by brute force](Locating-Subnautica's-install-location-on-macOS-(the-brute-force-approach)), then continue from step two of this guide once you have a Terminal window open at its location (open Terminal and enter `cd "<PATH>"` once you've got the right path in your clipboard).
       
 1. Next, we need to run the hardpatcher script in your game folder from the Terminal:
    
