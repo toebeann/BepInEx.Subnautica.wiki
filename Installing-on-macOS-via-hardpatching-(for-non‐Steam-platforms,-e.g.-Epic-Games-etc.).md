@@ -44,68 +44,11 @@ QModManager is not supported via this installation method, nor are any mods whic
          
          ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/f26cfda3-6334-48e1-9177-f8de9e66b9cb)
          
-         You can now continue to step 2 of this guide.
+         You can now continue to step two of this guide.
          
-   If you don't own Subnautica on Epic Games and are unable to determine how to find your Subnautica installation folder, you will need to follow these steps:
-   
-   1. Open Terminal from the Launchpad.
-   
-   1. Copy and paste the following command into the Terminal and run it:
-   
-      ```sh
-      "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/LaunchServices.framework/Versions/A/Support/lsregister" -dump | grep -E "/Subnautica.app" | rev | cut -d '/' -f2- | rev | cut -d '/' -f2- | cut -d '(' -f 1 | sed 's/^/\//'
-      ```
-   
-      ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/8c3cb798-6858-42ce-b774-89d8bce8450c)
+   If you don't own Subnautica on Epic Games and are unable to determine how to find your Subnautica installation folder, follow [the guide locate it by brute force](Locating-Subnautica's-install-location-on-macOS-(the-brute-force-approach)), then continue from step two of this guide once you have a Terminal window open at its location (open Terminal and enter `cd "<PATH>"` once you've got the right path in your clipboard).
       
-      In my case, I have Subnautica installed with Steam, and it prints possible locations where Subnautica might be installed in the Terminal.
-      
-      To determine which one is correct:
-      
-      1. Copy the path you want to check from the Terminal, then from the Finder menu bar click `Go` -> `Go to Folder...` and paste in the path you copied.
-      
-      1. In the Finder window which opens, locate `Subnautica.app` (you probably won't see the `.app` part), right-click it and choose `Show Package Contents`.
-         
-         ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/7ee762af-dd97-4f01-88cf-f0114a8c819a)
-         
-      1. Now, if you view the contents as a list (if you don't know how, you can right-click in the folder and choose `View` -> `as List`), and click the little arrow to expand the `Contents` folder, you should see something like this (note I also expanded the `Frameworks` folder inside `Contents`):
-         
-         ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/9fc6daa3-7557-4b2a-a137-befd5de42641)
-         
-         What you're looking for here are these two key things that highlight this is the right folder:
-         
-         1. The `SNAppData` folder at the bottom - this is where Subnautica stores your save games. 
-         1. The `UnityPlayer.dylib` file within `Frameworks` - this is the backbone of the Unity game engine which Subnautica runs on.
-         
-         If you don't see these, _you are not in the right place_ and need to try again with another path.
-         
-      1. Next, simply go back to your Terminal window and type the following command:
-         
-         ```sh
-         cd "<PASTE THE PATH HERE>"
-         ```
-         
-         **Note:** Make sure to remove the <>, but leave in the ""! It should look something like this once pasted properly:
-         
-         ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/f26cfda3-6334-48e1-9177-f8de9e66b9cb)
-         
-         You can now continue to step 2 of this guide.
-         
-   If you were still unable to determine how to find your Subnautica installation folder, there is one last thing you can try:
-   
-   1. Open Terminal from the Launchpad if it's not already open.
-   
-   1. Copy and paste the following command into the Terminal and run it:
-   
-   ```sh
-   sudo find / -iname Subnautica.app 2>/dev/null | grep '^/' | rev | cut -d '/' -f2- | rev
-   ```
-   
-   This command will require you to enter your password. It will also take a long time to complete as it will search every possible location on your Mac for Subnautica, and you will see nothing happening in the Terminal while it is running. You will likely be prompted multiple times to give permission to Terminal to access certain folders. You will want to click `Allow` for all of these, to make sure the command is able to check every location on your Mac.
-   
-   Once it has completed, you will see a list of possible paths where Subnautica might be installed printed in the Terminal. Use the instructions above to check if any of these folders are correct and navigate your Terminal to the correct folder, then continue on with step 2.
-   
-1. Hopefully it wasn't too arduous for you to get to this step. The rest is pretty simple.
+1. Next, we need to run the hardpatcher script in your game folder from the Terminal:
    
    1. Open this website in a new tab: [https://tobey.me/mods/bepinex/hardpatcher/](https://tobey.me/mods/bepinex/hardpatcher/)
       
