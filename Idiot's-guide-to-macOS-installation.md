@@ -33,7 +33,7 @@ If you own the game on Steam, simply [click here to jump straight to the Steam i
       
       <img width="437" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/c0cd2215-fefa-4a8f-85c3-aa01b23e629a">
       
-   1. On the `Installation` line, there is a folder icon next to the `UNINSTALL` button. Click the folder icon to open to folder where Subnautica is installed in Finder.
+   1. On the `Installation` line, there is a folder icon next to the `UNINSTALL` button. Click the folder icon to open the folder where Subnautica is installed in Finder.
       
       <img width="710" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/9d89d86c-9afa-4865-baa4-f4b475cfbad7">
       
@@ -41,7 +41,7 @@ If you own the game on Steam, simply [click here to jump straight to the Steam i
 
       <img width="920" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/cd87313e-bc36-4793-ad42-ff112df4f4a8">
       
-      **ℹ️** _Don't forget that the screenshots in this portion of the guide are using Untited Goose Game as an example - I only own Subnautica on Steam!_
+      **ℹ️** _Don't forget that the screenshots in this portion of the guide are using Untitled Goose Game as an example - I only own Subnautica on Steam!_
       
       Keep this Finder window open, it'll be useful later.
       
@@ -67,7 +67,7 @@ If you own the game on Steam, simply [click here to jump straight to the Steam i
       
       <img width="700" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/b7440fc1-99a4-4284-b60a-75728bf2244c">
       
-      **ℹ️** _Don't forget that the screenshots in this portion of the guide are using Untited Goose Game as an example - I only own Subnautica on Steam!_
+      **ℹ️** _Don't forget that the screenshots in this portion of the guide are using Untitled Goose Game as an example - I only own Subnautica on Steam!_
       
 With Subnautica added to Steam as a non-Steam game, you can now follow the below guide for Steam to install BepInEx and get mods running - just keep in mind that when the guide below tells you to browse the game folder via the Steam interface, you'll want to instead simply go back to the Finder window we opened earlier from Epic Games Launcher. If you closed it, follow step one above to open it again.
 
