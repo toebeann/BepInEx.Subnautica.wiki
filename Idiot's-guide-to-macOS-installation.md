@@ -1,89 +1,145 @@
-**This guide was written for macOS Monterey. The instructions below should still work for other versions of macOS, but there may be some slight differences.**
+**This guide was written for macOS Sonoma. The instructions below should still work for other versions of macOS, but there may be some slight differences.**
 
 If you run into any unexpected issues while following this guide, please feel free to send a DM on discord to `toebean` explaining the issue and I'll reply when I remember to check my message requests.
 
 ***
 
-**IMPORTANT NOTE**: If you wish to also use QModManager, it is _highly_ recommended to follow this guide first to get BepInEx working, and then follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide to get QModManager to work on macOS. Note that QModManager is only available if you own the game on Steam.
+**⚠️ IMPORTANT NOTE ⚠️**
+
+If you wish to also use QModManager, it is _highly_ recommended to follow this guide first to get BepInEx working, and then follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide to get QModManager to work on macOS. Note that QModManager can _only_ be used on the `legacy` branch of Subnautica, which is _only_ available if you own the game on Steam.
 
 ***
 
+* [Instructions for Epic Games and other non-Steam platforms](#epic-games-and-other-non-steam-platforms)
+  
+* [Instructions for Steam](#steam)
+  
+
 ## Epic Games and other non-Steam platforms
 
-[Click here for a full guide on installing Tobey's BepInEx Pack for Subnautica on macOS for non-Steam platforms](Installing-on-macOS-via-hardpatching-(for-non‐Steam-platforms,-e.g.-Epic-Games-etc.))
+The best way to run BepInEx mods in Subnautica is to launch the game with [Steam](https://store.steampowered.com/about/). Luckily, Steam provides a way to launch non-Steam games!
+
+If you own the game on Steam, simply [click here to jump straight to the Steam installation instructions](#steam), otherwise read on.
+
+**⚠️** Please ignore that the screenshots for this portion of the guide refer to Untitled Goose Game rather than Subnautica - I only have Subnautica on Steam and don't feel like buying it again! Just pretend that the screenshots show Subnautica wherever you see Untitled Goose Game.
+
+1. First, you'll want to open the folder where your Subnautica app is located in Finder.
+   
+   Example for Epic Games Launcher:
+   
+   1. Find Subnautica in your Epic Games Launcher library, then right-click it and choose `Manage`.
+      
+      <img width="437" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/c0cd2215-fefa-4a8f-85c3-aa01b23e629a">
+      
+   1. On the `Installation` line, there is a folder icon next to the `UNINSTALL` button. Click the folder icon to open to folder where Subnautica is installed in Finder.
+      
+      <img width="710" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/9d89d86c-9afa-4865-baa4-f4b475cfbad7">
+      
+   1. Hold the `Option` key to reveal the path bar at the bottom of the Finder window, and make a note of the location of where the game is installed. We'll need to know this when we add it to Steam.
+
+      <img width="920" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/cd87313e-bc36-4793-ad42-ff112df4f4a8">
+      
+      **ℹ️** _Don't forget that the screenshots in this portion of the guide are using Untited Goose Game as an example - I only own Subnautica on Steam!_
+      
+      Keep this Finder window open, it'll be useful later.
+      
+   If you don't own Subnautica on Epic Games and are unable to determine how to find your Subnautica installation folder, follow [the guide to locate it by brute force](Locating-Subnautica's-install-location-on-macOS-(the-brute-force-approach)), then come back to this guide once you have a Finder window open at its location, and make a note of the path.
+   
+1. Next, we need to add Subnautica to [Steam](https://store.steampowered.com/about/) as a non-Steam game, so that we can use Steam to launch Subnautica with mods:
+
+   1. With Steam open, in the menu bar at the top of the screen click `Games` -> `Add a Non-Steam Game to My Library...`
+      
+      <img width="595" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/f36d4899-de3a-4b1e-8ae2-6bd0f0db8171">
+      
+   1. In the window that opens up, if Subnautica is in the list, simply tick the box next to it. Otherwise, follow these steps:
+      
+      1. Click Browse at the bottom of the `Add Non-Steam Game` window.
+         
+      1. Navigate to the folder where Subnautica is located which we noted earlier, select the Subnautica app and click `Open`.
+         
+         <img width="800" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/773a9cfb-22bb-402b-8fa8-4cf390034c75">
+         
+         **ℹ️** _In the case of Epic Games Launcher, games are usually found in the `Shared` user folder. To navigate to the game, I had to click `Desktop` on the left, then hold the `Option` key and click `Users` in the path bar at the bottom, and from there I could navigate into `Shared` -> `Epic Games` -> `Subnautica` and select the Subnautica app._
+         
+   1. With the app selected in the `Add Non-Steam Game` window, click `Add Selected Programs` at the bottom.
+      
+      <img width="700" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/b7440fc1-99a4-4284-b60a-75728bf2244c">
+      
+      **ℹ️** _Don't forget that the screenshots in this portion of the guide are using Untited Goose Game as an example - I only own Subnautica on Steam!_
+      
+With Subnautica added to Steam as a non-Steam game, you can now follow the below guide for Steam to install BepInEx and get mods running - just keep in mind that when the guide below tells you to browse the game folder via the Steam interface, you'll want to instead simply go back to the Finder window we opened earlier from Epic Games Launcher. If you closed it, follow step one above to open it again.
+
+**ℹ️** If you find that launching the game via Steam for whatever reason doesn't work out for you, there is an alternative method to running the game with BepInEx, but it is not well supported. Please only use it as a last resort. [Click here for a guide and more information](Installing-on-macOS-via-hardpatching-(for-non‐Steam-platforms,-e.g.-Epic-Games-etc.)).
 
 ## Steam
 
-1. Download [Tobey's BepInEx Pack for Subnautica](https://www.nexusmods.com/subnautica/mods/1108). You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
+1. Step one is to download BepInEx and put the files in your Subnautica folder:
    
-1. Find Subnautica in your Steam library, then right-click it and choose `Manage` -> `Browse local files`.
+   1. Download [Tobey's BepInEx Pack for Subnautica](https://www.nexusmods.com/subnautica/mods/1108). You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
+      
+   1. Find Subnautica in your Steam library, then right-click it and choose `Manage` -> `Browse local files`.
+      
+      **⚠️** _If you added Subnautica to Steam as a non-Steam game, simply open the Finder window where the Subnautica app is located instead._
+      
+      ![image](https://user-images.githubusercontent.com/45315526/215345592-155f95f9-690b-4384-8285-b0667154c48e.png)
+      
+   1. Move the contents of the BepInEx archive you downloaded into the folder with your Subnautica app.
+      
+      ![image](https://user-images.githubusercontent.com/45315526/215345943-b4b282d6-0471-4aa9-beda-0be647a88ea9.png)
+      
+      **ℹ️** _The contents of the archive may have changed since this screenshot was taken, make sure to move all files and folders from the downloaded archive into the folder, whether they appear in this screenshot or not. However, the `run_bepinex.sh` file should **always** be here, as it is integral to this guide._
+      
+1. For step two, we need to make the `run_bepinex.sh` file executable, as this shell script is how we will launch the game with mods:
    
-   ![image](https://user-images.githubusercontent.com/45315526/215345592-155f95f9-690b-4384-8285-b0667154c48e.png)
-   
-1. Move the contents of the BepInEx archive you downloaded into this folder.
-   
-   ![image](https://user-images.githubusercontent.com/45315526/215345943-b4b282d6-0471-4aa9-beda-0be647a88ea9.png)
-   
-   **Note**: The contents of the archive may have changed since this screenshot was taken, make sure to move all files and folders from the downloaded archive into the folder, whether they appear in this screenshot or not.
-   
-1. 1. Hold the `Option` key to reveal the path bar at the bottom of the Finder window:
+   1. Open Terminal from Launchpad by pressing `Command + Space`, typing `terminal` and pressing enter.
       
-      ![image](https://user-images.githubusercontent.com/45315526/215346057-c64b0a42-feff-447b-a965-3bc9b9430a76.png)
+      <img width="600" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/f374da75-5c74-4b49-99c2-25daa296c504">
       
-   1. Then, right-click on the final folder of the path bar (usually "Subnautica") and click `Open in Terminal` from the menu.
+      **ℹ️** _This guide hasn't been tested with iTerm2 or other terminal apps. Use the standard terminal if you have problems._
       
-      ![image](https://user-images.githubusercontent.com/45315526/215346129-aad0cbf4-842b-4bd0-92b2-afd3febb5846.png)
-      
-      **Note**: On some macOS versions you may not see the option to `Open in Terminal`. In this case, follow these steps:
-      
-      1. Right-click on the final folder of the path bar and click `Copy "Subnautica" as pathname`.
-      
-      1. Then, open Terminal from the Launchpad.
-      
-      1. In the Terminal window, type the following command, replacing `<PASTE THE PATHNAME HERE>` with the pathname you just copied, and then press enter:
+   1. In the Terminal window, type the following command followed by a `Space`. **Don't press enter yet!**
       
       ```sh
-      cd "<PASTE THE PATHNAME HERE>"
+      chmod u+x 
       ```
       
-      **Note**: Make sure to remove the `<>`, but leave in the `""`! It should look like this once pasted properly:
+      **⚠️** _The `Space` after the `u+x` is important! Better to have too many spaces than not enough_ 😄
       
-      ![image](https://user-images.githubusercontent.com/45315526/215370531-ca78ba7c-7d7d-4d08-b1b0-38ee0df796e9.png)
+   1. Now, drag the `run_bepinex.sh` file from your Subnautica folder into the Terminal window:
       
-      You can now continue with the rest of this guide.
+      <img width="585" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/af2f670e-0f34-4a7d-928f-e778f3ba7209">
       
-1. In the Terminal window, paste the following command and then press enter:
+   1. Press enter to run the command:
+      
+      <img width="585" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/5b3c3424-6c7b-4ec3-bffd-6ad4589092fb">
+      
+      **ℹ️** _It's normal for there to be no output after running the command. If you get output, it _probably_ means you did something wrong. Check that you have a `Space` after the `u+x` and before the path to `run_bepinex.sh`, like in the screenshot above._
+      
+   1. You can now close the Terminal window.
+      
+1. Step three is telling Steam to launch the game via the `run_bepinex.sh` script:
    
-   ```sh
-   chmod u+x run_bepinex.sh
-   ```
-   
-   ![image](https://user-images.githubusercontent.com/45315526/215346216-0b079550-33ab-4987-be33-7a45ca02e4e2.png)
-   
-   **Note**: It's normal for there to be no console output after entering this command.
-   
-1. Close the Terminal window. Back in the Finder window, again holding the `Option` key, right-click the final folder of the path bar and this time click `Copy "Subnautica" as Pathname`.
-   
-   ![image](https://user-images.githubusercontent.com/45315526/215346372-56bdac30-dbf8-44f6-9d9d-0514ef319269.png)
-   
-   Your clipboard should now contain the full path to the Subnautica directory when you paste it with `Command + V`. For example, on my machine it looks like this:
-   `/Users/tobey/Library/Application Support/Steam/steamapps/common/Subnautica`
-   
-1. Back in your Steam library, right-click Subnautica and this time choose `Properties...` from the menu.
-   
-1. In the `General` tab, set your launch options like this, replacing `<PASTE THE PATHNAME HERE>` with the pathname you just copied:
-   
-   ```
-   "<PASTE THE PATHNAME HERE>/run_bepinex.sh" %command%
-   ```
-   
-   **Note**: Make sure to remove the `<>`, but leave in the `""`! It should look like this once pasted properly:
-   
-   ![image](https://user-images.githubusercontent.com/45315526/215346645-9a0670cd-f8e7-4d08-9a29-3fa50e5acd5c.png)
-   
+   1. Back in the Finder window of your Subnautica folder, right-click the `run_bepinex.sh` file, and holding the `Option` key, click `Copy "run_bepinex.sh" as Pathname`.
+      
+      Your clipboard should now contain the full path to the `run_bepinex.sh` script in your Subnautica folder when you paste it with `Command + V`. For example, on my machine it looks like this:
+      
+      `/Users/toebean/Library/Application Support/Steam/steamapps/common/Subnautica/run_bepinex.sh`
+      
+   1. In your Steam library, right-click Subnautica and this time choose `Properties...` from the menu.
+      
+   1. In the `General` tab (or the `Shortcut` tab if you have added Subnautica as a non-Steam game), set your launch options like this, replacing `<PASTE THE PATHNAME HERE>` with the pathname you just copied:
+      
+      ```
+      "<PASTE THE PATHNAME HERE>" %command%
+      ```
+      
+      **⚠️** Make sure to remove the `<>`, but leave in the `""`! It should look like this once pasted properly:
+      
+      ![image](https://user-images.githubusercontent.com/45315526/215346645-9a0670cd-f8e7-4d08-9a29-3fa50e5acd5c.png)
+      
 1. Run the game via Steam.
    
-1. If you see a prompt warning you that "`libdoorstop_x64.dylib`" cannot be opened, follow these steps:
+   If you see a prompt warning you that "`libdoorstop_x64.dylib`" cannot be opened, follow these steps:
    
    1. Open `System Preferences`.
    1. Go to `Security & Privacy` and select the `General` tab.
