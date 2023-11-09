@@ -6,7 +6,9 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 **⚠️ IMPORTANT NOTE ⚠️**
 
-If you wish to also use QModManager, it is _highly_ recommended to follow this guide first to get BepInEx working, and then follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide to get QModManager to work on macOS. Note that QModManager can _only_ be used on the `legacy` branch of Subnautica, which is _only_ available if you own the game on Steam.
+If you wish to also use QModManager, it is _highly_ recommended to follow this guide first to get BepInEx working, and then follow [the guide to installing QModManager on macOS](Installing-QModManager-on-macOS).
+
+Please note that QModManager can _only_ be used on the `legacy` branch of Subnautica, which is _only_ available if you own the game on Steam.
 
 ***
 
