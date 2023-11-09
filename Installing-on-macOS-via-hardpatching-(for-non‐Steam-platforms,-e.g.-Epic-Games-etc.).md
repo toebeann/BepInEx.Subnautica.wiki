@@ -4,16 +4,18 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ***
 
-**IMPORTANT NOTE:** This installation method is a deprecated workaround. Currently the best way to use BepInEx and mods for Subnautica on macOS is to launch it with Steam (even if you don't own it on Steam, e.g. you have it on the Epic Games Launcher), following the instructions in [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation). However, it is possible to run most of the latest mods without launching through Steam by following the guide below - but please note that is not well supported and should only be used as a last resort.
+**⚠️ IMPORTANT NOTE ⚠️**
+
+This installation method is a deprecated workaround. Currently the best way to use BepInEx and mods for Subnautica on macOS is to launch it with Steam (even if you don't own it on Steam, e.g. you have it on the Epic Games Launcher), following the instructions in [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation). However, it is possible to run most of the latest mods without launching through Steam by following the guide below - but please note that is not well supported and should only be used as a last resort.
 
 QModManager is not supported via this installation method, nor are any mods which require it:
 
-- QModManager requires the `legacy` Steam beta branch, which is _only_ available on Steam.
+- QModManager requires the `legacy` Steam beta branch, which is _only_ available if you own the game on Steam.
 - QModManager requires the use of BepInEx patchers, and this installation method only supports BepInEx plugins.
 
 ***
 
-**YOU WILL NEED TO FOLLOW THESE INSTRUCTIONS AGAIN WHENEVER SUBNAUTICA UPDATES, SO YOU SHOULD PROBABLY BOOKMARK THIS PAGE**
+**⚠️ YOU WILL NEED TO FOLLOW THESE INSTRUCTIONS AGAIN WHENEVER SUBNAUTICA UPDATES, SO YOU SHOULD PROBABLY BOOKMARK THIS PAGE ⚠️**
 
 1. First, you will need to find the folder where Subnautica is installed in your Terminal.
    
@@ -29,7 +31,7 @@ QModManager is not supported via this installation method, nor are any mods whic
       
       Assuming you have a terminal window open, you can now skip ahead to step 2 of this guide.
       
-      **Note:** On some macOS versions you may not see the option to `Open in Terminal`. In this case, follow these steps:
+      **⚠️** On some macOS versions you may not see the option to `Open in Terminal`. In this case, follow these steps:
       
       1. Right-click on the final folder of the path bar and click `Copy "Subnautica" as Pathname`.
       
@@ -40,7 +42,7 @@ QModManager is not supported via this installation method, nor are any mods whic
          cd "<PASTE THE PATHNAME HERE>"
          ```
          
-         **Note:** Make sure to remove the <>, but leave in the ""! It should look something like this once pasted properly:
+         **⚠️** Make sure to remove the <>, but leave in the ""! It should look something like this once pasted properly:
          
          ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/f26cfda3-6334-48e1-9177-f8de9e66b9cb)
          
