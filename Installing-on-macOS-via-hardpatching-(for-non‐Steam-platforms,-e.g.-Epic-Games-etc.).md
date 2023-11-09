@@ -4,7 +4,7 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ***
 
-**IMPORTANT NOTE:** This installation method is a workaround. Currently the best way to use BepInEx and mods for Subnautica on macOS is to own Subnautica on Steam and follow the instructions for Steam installation in [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation). However, it is possible to run most of the latest mods on other platforms by following this guide.
+**IMPORTANT NOTE:** This installation method is a deprecated workaround. Currently the best way to use BepInEx and mods for Subnautica on macOS is to launch it with Steam (even if you don't own it on Steam, e.g. you have it on the Epic Games Launcher), following the instructions in [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation). However, it is possible to run most of the latest mods on other platforms by following the guide below - but please note that is not well supported and should only be used as a last resort.
 
 QModManager is not supported via this installation method, nor are any mods which require it:
 
