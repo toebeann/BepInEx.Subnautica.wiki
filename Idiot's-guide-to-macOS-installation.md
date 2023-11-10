@@ -74,6 +74,8 @@ With Subnautica added to Steam as a non-Steam game, you can now follow the below
 
 ## Steam
 
+If you don't own the game on Steam, first [follow the instructions to add a non-Steam game to Steam](#epic-games-and-other-non-steam-platforms), then come back and follow these steps.
+
 1. Step one is to download BepInEx and put the files in your Subnautica installation folder:
    
    1. Download [Tobey's BepInEx Pack for Subnautica](https://www.nexusmods.com/subnautica/mods/1108). You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
