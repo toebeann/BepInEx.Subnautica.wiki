@@ -27,7 +27,7 @@ If for whatever reason you still can't determine the install location, we'll hav
    
    1. Copy the path you want to check from the Terminal, then from the Finder menu bar click `Go` -> `Go to folder...`, paste in the path you copied and press enter.
    
-   1. In the Finder window which opens, right-click the Subnautica app and choose `Show Package Contents`.
+   1. In the Finder window which opens, right-click the Subnautica app (`Subnautica.app`) and choose `Show Package Contents`.
       
       ![image](https://user-images.githubusercontent.com/45315526/261891073-7ee762af-dd97-4f01-88cf-f0114a8c819a.png)
       
@@ -42,7 +42,7 @@ If for whatever reason you still can't determine the install location, we'll hav
       
       If you don't see these, _you are not in the right place_ and need to try again with another path from the Terminal output.
       
-   Once you have found the right place, press the back arrow at the top of the Finder window to navigate back to the folder with the Subnautica app - this is the folder you want to install BepInEx into. At this point, you should go back to whatever guide linked you here and continue.
+   Once you have found the right place, press the back arrow at the top of the Finder window to navigate back to the folder with the Subnautica app (`Subnautica.app`) - this is the folder you want to install BepInEx into. At this point, you should go back to whatever guide linked you here and continue.
    
 1. If you were still unable to determine how to find your Subnautica installation folder, there is one last thing you can try:
    
