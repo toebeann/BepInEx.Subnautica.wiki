@@ -16,7 +16,6 @@ Please note that QModManager can _only_ be used on the `legacy` branch of Subnau
   
 * [Instructions for Steam](#steam)
   
-
 ## Epic Games and other non-Steam platforms
 
 The best way to run BepInEx mods in Subnautica is to launch the game with [Steam](https://store.steampowered.com/about/). Luckily, Steam provides a way to launch non-Steam games!
@@ -25,7 +24,7 @@ If you own the game on Steam, simply [click here to jump straight to the Steam i
 
 **⚠️** Please ignore that the screenshots for this portion of the guide refer to Untitled Goose Game rather than Subnautica - I only have Subnautica on Steam and don't feel like buying it again! Just pretend that the screenshots show Subnautica wherever you see Untitled Goose Game.
 
-1. First, you'll want to open the folder where your Subnautica app is located in Finder.
+1. First, you'll want to open the folder where your Subnautica app (`Subnautica.app`) is located in Finder.
    
    Example for Epic Games Launcher:
    
@@ -61,7 +60,7 @@ If you own the game on Steam, simply [click here to jump straight to the Steam i
          
          <img width="800" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/773a9cfb-22bb-402b-8fa8-4cf390034c75">
          
-         **ℹ️** _In the case of Epic Games Launcher, games are usually found in the `Shared` user folder. To navigate to the game, I had to click `Desktop` on the left, then hold the `Option` key and click `Users` in the path bar at the bottom, and from there I could navigate into `Shared` -> `Epic Games` -> `Subnautica` and select the Subnautica app._
+         **ℹ️** _In the case of Epic Games Launcher, games are usually found in the `Shared` user folder. To navigate to the game, I had to click `Desktop` on the left, then hold the `Option` key and click `Users` in the path bar at the bottom, and from there I could navigate into `Shared` -> `Epic Games` -> `Subnautica` and select the Subnautica app (`Subnautica.app`)._
          
    1. With the app selected in the `Add Non-Steam Game` window, click `Add Selected Programs` at the bottom.
       
@@ -75,17 +74,17 @@ With Subnautica added to Steam as a non-Steam game, you can now follow the below
 
 ## Steam
 
-1. Step one is to download BepInEx and put the files in your Subnautica folder:
+1. Step one is to download BepInEx and put the files in your Subnautica installation folder:
    
    1. Download [Tobey's BepInEx Pack for Subnautica](https://www.nexusmods.com/subnautica/mods/1108). You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.Subnautica/releases/latest), whichever you prefer.
       
    1. Find Subnautica in your Steam library, then right-click it and choose `Manage` -> `Browse local files`.
       
-      **⚠️** _If you added Subnautica to Steam as a non-Steam game, simply open the Finder window where the Subnautica app is located instead._
+      **⚠️** _If you added Subnautica to Steam as a non-Steam game, simply open the Finder window where the Subnautica app (`Subnautica.app`) is located instead._
       
       ![image](https://user-images.githubusercontent.com/45315526/215345592-155f95f9-690b-4384-8285-b0667154c48e.png)
       
-   1. Move the contents of the BepInEx archive you downloaded into the folder with your Subnautica app.
+   1. Move the contents of the BepInEx archive you downloaded into the folder with your Subnautica app (`Subnautica.app`).
       
       ![image](https://user-images.githubusercontent.com/45315526/215345943-b4b282d6-0471-4aa9-beda-0be647a88ea9.png)
       
@@ -139,6 +138,8 @@ With Subnautica added to Steam as a non-Steam game, you can now follow the below
       
       ![image](https://user-images.githubusercontent.com/45315526/215346645-9a0670cd-f8e7-4d08-9a29-3fa50e5acd5c.png)
       
+      **⚠️** _The quotes surrounding the path to `run_bepinex.sh` are important! Don't forget them!_
+      
 1. Run the game via Steam.
    
    If you see a prompt warning you that "`libdoorstop_x64.dylib`" cannot be opened, follow these steps:
@@ -164,7 +165,9 @@ And now you're ready to go wild installing mods. Have fun!
 
 ***
 
-If you wish to also use QModManager, you will need to follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide to get QModManager to work on macOS. Note that QModManager is only available if you own the game on Steam.
+If you wish to also use QModManager, you will need to next follow [the guide to installing QModManager on macOS](Installing-QModManager-on-macOS).
+
+Please note that QModManager can _only_ be used on the `legacy` branch of Subnautica, which is _only_ available if you own the game on Steam.
 
 ***
 
