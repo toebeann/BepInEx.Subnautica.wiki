@@ -22,7 +22,7 @@ If you don't own the game on Steam, you'll need to add it to Steam as a non-Stea
 
 By far the easiest, most foolproof way to get BepInEx working for Subnautica is to to use [gib](https://github.com/toebeann/gib) _(tobey's Guided Installer for BepInEx)_.
 
-Simply follow the instructions in the [gib README](https://github.com/toebeann/gib#readme) to get BepInEx up and running.
+Simply download [Tobey's BepInEx Pack for Subnautica](https://www.nexusmods.com/subnautica/mods/1108), then follow the instructions in the [gib README](https://github.com/toebeann/gib#readme) to get BepInEx up and running.
 
 ## Manual Installation
 
