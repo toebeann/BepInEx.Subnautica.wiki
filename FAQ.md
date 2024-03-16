@@ -1,3 +1,8 @@
+> [!TIP]\
+> All file paths mentioned in this FAQ are relative to your game folder, i.e. `BepInEx/LogOutput.log` = `[game folder]/BepInEx/LogOutput.log`, where `[game folder]` is the path to the folder containing the game's executable (e.g. `Subnautica.exe`).
+> 
+> Steam users can find this folder by right-clicking the game in their Steam library and selecting `Manage` -> `Browse local files`.
+
 ## What is this?
 
 BepInEx is a general purpose framework for Unity modding. This is a BepInEx pack for Subnautica, preconfigured and ready to use.
@@ -17,9 +22,19 @@ No.
 
 ## Where can I find mods made for BepInEx?
 
-You can find some under the `Requirements` section of [the Description tab on the Nexus Mods mod page](https://www.nexusmods.com/subnautica/mods/1108?tab=description), under the heading `Mods requiring this file`. More will be coming soon, please be patient.
+You can find some under the `Requirements` section of [the Description tab on the Nexus Mods mod page](https://www.nexusmods.com/subnautica/mods/1108?tab=description), under the heading `Mods requiring this file`.
 
-## Some of the BepInEx plugins I installed aren't working!
+## Nothing has changed in-game after I installed this!
+
+Aside from the console window opening up on Windows and some Linux systems, **this pack doesn't make any noticeable changes in-game by itself**. This pack simply loads BepInEx plugins and patchers, and it is up to _them_ to make changes to your game!
+
+So, if you haven't yet actually installed any mods, BepInEx is probably working fine. Especially if you see the console window opening up, otherwise you can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder.
+
+If BepInEx itself seems to be working, but you have installed mods which aren't working, see the below sections:
+- [BepInEx loads, but none of my mods are working!](#bepinex-loads-but-none-of-my-mods-are-working)
+- [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
+
+## Some of my BepInEx plugins aren't working!
 
 Issues with BepInEx plugins are usually going to be either an installation issue caused by a mod manager, some manner of [PEBCAK issue](https://en.wikipedia.org/wiki/User_error), or a bug with the plugin itself.
 
@@ -42,7 +57,7 @@ This was added to this installation of BepInEx as an easy way for Windows users 
 
 If you close the console window it will also close the game, so we advise against it.
 
-If you would like to disable the console window entirely, you can do this easily with [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). In-game, press F5. then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Subnautica for this change to take effect. You can still access the log output from tile `Subnautica/BepInEx/LogOutput.log`.
+If you would like to disable the console window entirely, you can do this easily with [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). In-game, press `F5`. then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Subnautica for this change to take effect. You can still access the log output from tile `Subnautica/BepInEx/LogOutput.log`.
 
 ## I can't access the Steam overlay with BepInEx installed!
 
