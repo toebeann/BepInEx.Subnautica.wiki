@@ -34,6 +34,14 @@ If BepInEx itself seems to be working, but you have installed mods which aren't 
 - [BepInEx loads, but none of my mods are working!](#bepinex-loads-but-none-of-my-mods-are-working)
 - [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
 
+## BepInEx loads, but none of my mods are working!
+
+First things first, make sure you actually installed the mods to the right place. Refer to the [Installing mods](https://github.com/toebeann/BepInEx.Subnautica#installing-mods) section of the [README](https://github.com/toebeann/BepInEx.Subnautica/blob/main/README.md#installing-mods) for details.
+
+If _none_ of your mods are working, first try restarting your computer. Genuinely, sometimes things just go wonky with computers and a reboot will fix it.
+
+Otherwise, refer to the below section: [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
+
 ## Some of my BepInEx plugins aren't working!
 
 Issues with BepInEx plugins are usually going to be either an installation issue caused by a mod manager, some manner of [PEBCAK issue](https://en.wikipedia.org/wiki/User_error), or a bug with the plugin itself.
