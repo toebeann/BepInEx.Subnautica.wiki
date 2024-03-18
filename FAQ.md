@@ -50,7 +50,7 @@ This BepInEx pack includes [Tobey's Plugin Doctor for BepInEx 5](https://github.
 
 It simply prints a report of all found issues in the logs for you to read over, advising you on how to handle them.
 
-To access the report, simply load the file `BepInEx/LogOutput.log` in the text-editor of your choice, and search for
+To access the report, simply load the file `BepInEx/LogOutput.log` in the text editor of your choice, and search for
 "PLUGIN DOCTOR REPORT" (with Ctrl+F where available). You can also see it printed in the console window which opens when you start the game, if you have it enabled on a compatible operating system.
 
 If the report advises you to consult with the developer of the plugin, you should go to wherever you downloaded the plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus, the issues or discussions page on GitHub, etc. Failing that you can reach out to the wider modding community (see below).
@@ -65,7 +65,11 @@ This was added to this installation of BepInEx as an easy way for Windows users 
 
 If you close the console window it will also close the game, so we advise against it.
 
-If you would like to disable the console window entirely, you can do this easily with [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). In-game, press `F5`. then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Subnautica for this change to take effect. You can still access the log output from tile `BepInEx/LogOutput.log`.
+If you would like to disable the console window entirely, you can do this easily with [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). In-game, press `F5`. then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Subnautica for this change to take effect.
+
+Alternatively, you can edit the BepInEx configuration file directly if you prefer. To do so, open the file `BepInEx/config/BepInEx.cfg` in a text editor, find the heading `[Logging.Console]` and change the setting `Enabled` to `false`, then save the file. You will need to restart Subnautica for this change to take effect.
+
+With the console window disabled, you can still access the log output from the file `BepInEx/LogOutput.log`.
 
 ## I can't access the Steam overlay with BepInEx installed!
 
