@@ -56,7 +56,7 @@ Make sure to also check any notifications in the 🔔 icon at the top right. If 
 
 First things first, make sure you actually installed the mods to the right place. Refer to the [Installing mods](https://github.com/toebeann/BepInEx.Subnautica#installing-mods) section of the [README](https://github.com/toebeann/BepInEx.Subnautica/blob/main/README.md#installing-mods) for details.
 
-If you are sure you have everything are installed correctly:
+If you are sure you have everything installed correctly:
 
 1. Windows users: Make sure you launch the game from Steam, Epic or whatever platform you own it with. Launching via the .exe directly or from a desktop shortcut will not work, unless the shortcut was created by Steam/Epic etc.
    
