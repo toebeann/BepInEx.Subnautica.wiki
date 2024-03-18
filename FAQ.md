@@ -26,9 +26,9 @@ You can find some under the `Requirements` section of [the Description tab on th
 
 ## Nothing has changed in-game after I installed this!
 
-Aside from the console window opening up on Windows and some Linux systems, **this pack doesn't make any noticeable changes in-game by itself**. This pack simply loads BepInEx plugins and patchers, and it is up to _them_ to make changes to your game!
+**This pack doesn't make any noticeable changes in-game by itself**. This pack simply loads BepInEx plugins and patchers, and it is up to _them_ to make changes to your game!
 
-So, if you haven't yet actually installed any mods, BepInEx is probably working fine. Especially if you see the console window opening up, otherwise you can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder.
+So, if you haven't yet actually installed any mods, BepInEx is probably working fine. You can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder.
 
 If BepInEx itself seems to be working, but you have installed mods which aren't working, see the below sections:
 - [BepInEx loads, but none of my mods are working!](#bepinex-loads-but-none-of-my-mods-are-working)
@@ -51,7 +51,7 @@ This BepInEx pack includes [Tobey's Plugin Doctor for BepInEx 5](https://github.
 It simply prints a report of all found issues in the logs for you to read over, advising you on how to handle them.
 
 To access the report, simply load the file `BepInEx/LogOutput.log` in the text editor of your choice, and search for
-"PLUGIN DOCTOR REPORT" (with Ctrl+F where available). You can also see it printed in the console window which opens when you start the game, if you have it enabled on a compatible operating system.
+"PLUGIN DOCTOR REPORT" (with Ctrl+F where available). You can also see it printed in the console window, if you have it enabled on a compatible operating system.
 
 If the report advises you to consult with the developer of the plugin, you should go to wherever you downloaded the plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus, the issues or discussions page on GitHub, etc. Failing that you can reach out to the wider modding community (see below).
 
@@ -59,13 +59,19 @@ If the report advises you to consult with the modding community, I recommend the
 
 ## What's with the weird console window that opens whenever I start the game with BepInEx installed?
 
-This was added to this installation of BepInEx as an easy way for Windows users to determine whether BepInEx has been installed correctly. We have had a number of users think it isn't working simply because they didn't see any difference in-game after installing BepInEx and nothing else.
+Old versions of the pack shipped with the console enabled by default, as an easy way for Windows users to determine whether BepInEx has been installed correctly.
+
+However, the console can cause stuttering and latency issues in-game when messages are printed frequently, whether by mods or by the game itself.
+
+As such, new versions of the pack will ship with the console disabled by default, and it is recommended that users upgrade to the latest version at their earliest convenience.
 
 ## Can I close the console window?
 
 If you close the console window it will also close the game, so we advise against it.
 
-If you would like to disable the console window entirely, you can do this easily with [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). In-game, press `F5`. then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Subnautica for this change to take effect.
+If you would like to disable the console window entirely, you should update to the latest version of the pack, which has the console disabled by default.
+
+If for whatever reason you can't update the pack, you can disable the console with [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). In-game, press `F5`. then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Subnautica for this change to take effect.
 
 Alternatively, you can edit the BepInEx configuration file directly if you prefer. To do so, open the file `BepInEx/config/BepInEx.cfg` in a text editor, find the heading `[Logging.Console]` and change the setting `Enabled` to `false`, then save the file. You will need to restart Subnautica for this change to take effect.
 
