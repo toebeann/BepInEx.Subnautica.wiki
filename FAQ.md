@@ -111,6 +111,7 @@ Mods operate under the assumption that the game is in a specific state, has spec
 
 ## I have a problem that isn't described above!
 
-Feel free to post a comment on [the Posts tab on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=posts) describing your issue, and I'll try to help you out. But if you're just going to ask a question that could have been answered by [reading the instructions](https://github.com/toebeann/BepInEx.Subnautica#readme) or this FAQ, there's a good chance you'll get a snarky response.
+You can try reaching out to the wider modding community. I recommend the [Subnautica Modding Community discord server](https://discord.gg/UpWuWwq). Head to the `#help-and-support` channel, describe the problem you need help with, and upload your full log file (found at `BepInEx/LogOutput.log`) for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
 
-Alternatively, you could reach out to the wider modding community. I recommend the [Subnautica Modding Community discord server](https://discord.gg/UpWuWwq). Head to the `#help-and-support` channel, describe the problem you need help with, and upload your full log file (found at `BepInEx/LogOutput.log`) for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
+Alternatively, feel free to post a comment on [the posts tab of this pack on Nexus Mods](https://www.nexusmods.com/subnautica/mods/1108?tab=posts) describing your issue, and I'll try to help you out. But be forewarned: if you're just going to ask a question that could have been answered by [reading the instructions](https://github.com/toebeann/BepInEx.Subnautica#readme) or this FAQ, there's a good chance you'll get a snarky response.
+
