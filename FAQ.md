@@ -60,7 +60,7 @@ If you are sure you have everything installed correctly:
 
 1. Windows users: Make sure you launch the game from Steam, Epic or whatever platform you own it with. Launching via the .exe directly or from a desktop shortcut will not work, unless the shortcut was created by Steam/Epic etc.
    
-1. If you're not on Windows, or you own the game on Steam and don't get mods loading in-game when launching via Steam, check the log file found at `BepInEx/LogOutput.log` for the following lines:
+1. Steam users: check the log file found at `BepInEx/LogOutput.log` for the following lines:
    ```
    [Warning: Unity Log] Missing Steam DRM
    [Warning: Unity Log] Couldn't initialize Steamworks
