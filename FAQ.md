@@ -78,7 +78,7 @@ If you are sure you have everything installed correctly:
    [Warning: Unity Log] Missing Steam DRM
    [Warning: Unity Log] Couldn't initialize Steamworks
    ```
-   If you see these lines, the TL;DR fix is to restart Steam and/or your computer until the problem goes away. This issue is caused by a glitch between Steam and the game, and is out of our control.
+   If you see these lines, the TL;DR fix is to restart Steam and/or your computer until the problem goes away and make sure to _always_ launch the game from Steam. This issue is caused by a glitch between Steam and the game, and is out of our control.
    
 1. Otherwise, refer to the below section: [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
 
