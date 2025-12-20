@@ -1,3 +1,13 @@
+> [!WARNING]
+>
+> **The information on this page is no longer relevant!**
+>
+> Since the [Subnautica Security Hotfix](https://store.steampowered.com/news/app/264710/view/507340830949770983?l=english) released on October 3rd 2025, the `legacy` branch of Subnautica is no longer available on Steam. As such, QModManager is no longer relevant for Subnautica modding, as mods for QModManager are _only_ compatible with the `legacy` branch.
+>
+> This page is left available as a reference material only.
+
+***
+
 **This guide was written for macOS Monterey. The instructions below should still work for other versions of macOS, but there may be some slight differences.**
 
 If you run into any unexpected issues while following this guide, join the [Subnautica Modding discord server](https://discord.gg/UpWuWwq) and send a message in one of the #help-and-support channels describing your problem. Make sure to mention you were following this guide, and what step you got stuck on, and I or someone else will help you out.
