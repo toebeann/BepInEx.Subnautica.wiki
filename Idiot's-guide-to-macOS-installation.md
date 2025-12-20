@@ -4,14 +4,6 @@ If you run into any unexpected issues while following this guide, join the [Subn
 
 ***
 
-**⚠️ IMPORTANT NOTE ⚠️**
-
-If you wish to also use QModManager, it is _highly_ recommended to follow this guide first to get BepInEx working, and then follow [the guide to installing QModManager on macOS](Installing-QModManager-on-macOS).
-
-Please note that QModManager can _only_ be used on the `legacy` branch of Subnautica, which is _only_ available if you own the game on Steam.
-
-***
-
 ## Prerequisites
 
 If you don't own the game on Steam, you'll need to add it to Steam as a non-Steam game to run BepInEx on macOS. Follow [the guide to add a non-Steam game to Steam](https://github.com/toebeann/gib/wiki/Adding-non%E2%80%90Steam-games-to-Steam) if you're unsure how.
@@ -118,12 +110,6 @@ At this point, assuming the game opens as normal, you're done! BepInEx is instal
    ![image](https://user-images.githubusercontent.com/45315526/215347540-4f26a2a6-1756-4ae6-8809-6fe765d5d0f3.png)
    
 And now you're ready to go wild installing mods. Have fun!
-
-***
-
-If you wish to also use QModManager, you will need to next follow [the guide to installing QModManager on macOS](Installing-QModManager-on-macOS).
-
-Please note that QModManager can _only_ be used on the `legacy` branch of Subnautica, which is _only_ available if you own the game on Steam.
 
 ***
 
