@@ -6,6 +6,8 @@
 >
 > This page is left available as a reference material only.
 
+***
+
 ## Is BepInEx compatible with QModManager?
 
 **BepInEx itself is _fully_ compatible with QModManager.** In fact, QModManager _requires_ BepInEx.
