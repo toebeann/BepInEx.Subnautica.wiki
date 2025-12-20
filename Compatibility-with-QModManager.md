@@ -2,7 +2,7 @@
 >
 > **The information on this page is no longer relevant!**
 >
-> Since the [Subnautica Security Hotfix](https://store.steampowered.com/news/app/264710/view/507340830949770983?l=english) released on October 3rd 2025, the `legacy` branch of Subnautica is no longer available on Steam. As such, QModManager is no longer relevant for Subnautica modding, as mods for QModManager are _only_ compatible with the `legacy` branch.
+> Since the [Subnautica Security Hotfix](https://store.steampowered.com/news/app/264710/view/507340830949770983) released on October 3rd 2025, the `legacy` branch of Subnautica is no longer available on Steam. As such, QModManager is no longer relevant for Subnautica modding, as mods for QModManager are _only_ compatible with the `legacy` branch.
 >
 > This page is left available as a reference material only.
 
