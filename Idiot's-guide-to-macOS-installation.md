@@ -76,7 +76,7 @@ If you're a glutton for punishment, follow these instructions to install manuall
       
    1. In your Steam library, right-click Subnautica and this time choose `Properties...` from the menu.
       
-   1. In the `General` tab (or the `Shortcut` tab if you have added Subnautica as a non-Steam game), set your launch options like this, replacing `<PASTE THE PATHNAME HERE>` with the pathname you just copied - you might find it easiest to first paste the pathname, then surround it in quotes (") and add the rest:
+   1. In the `General` tab (or the `Shortcut` tab if you have added Subnautica as a non-Steam game), set your launch options like this, replacing `<PASTED PATHNAME HERE>` with the pathname you just copied - you might find it easiest to first paste the pathname, then surround it in quotes (") and add the rest:
       
       ```
       /usr/bin/arch -x86_64 /bin/bash "<PASTED PATHNAME HERE>" %command%
